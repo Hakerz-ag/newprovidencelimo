@@ -2,3 +2,4 @@
 api/
 vercel.json
 *_test*
+node_modules

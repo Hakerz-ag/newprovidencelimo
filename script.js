@@ -30,7 +30,7 @@
      - first submission triggers FormSubmit's activation email to the
        site owner; once activated all deliveries are automatic
   ------------------------------------------------------------------ */
-  var ENDPOINT = 'https://formsubmit.co/ajax/pranoymaz@gmail.com';
+  var ENDPOINT = '/api/contact'; // same-origin serverless function (Vercel)
 
   function setStatus(form, msg, ok) {
     var el = form.querySelector('.form-status');
@@ -69,8 +69,8 @@
           return r.json();
         })
         .then(function (res) {
-          if (res && (res.success === 'true' || res.success === true)) {
-            setStatus(form, '✓ Sent! We got it and will reach out shortly. Urgent? Call (908) 560-8568.', true);
+          if (res && (res.ok === true || res.ok === 'true' || res.success === 'true' || res.success === true)) {
+            setStatus(form, '✓ Sent! We got it and will reach out shortly.', true);
             form.reset();
           } else {
             throw new Error(res && res.message ? res.message : 'Unknown response');

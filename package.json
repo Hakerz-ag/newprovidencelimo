@@ -1,0 +1,23 @@
+{
+  "name": "npl-site",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hakerz-ag/newprovidencelimo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hakerz-ag/newprovidencelimo/issues"
+  },
+  "homepage": "https://github.com/Hakerz-ag/newprovidencelimo#readme",
+  "dependencies": {
+    "nodemailer": "^10.6.2"
+  }
+}
