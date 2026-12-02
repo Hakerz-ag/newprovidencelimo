@@ -70,7 +70,7 @@
         })
         .then(function (res) {
           if (res && (res.ok === true || res.ok === 'true' || res.success === 'true' || res.success === true)) {
-            setStatus(form, '✓ Sent! We got it and will reach out shortly. Urgent? Call (908) 560-8568.', true);
+            setStatus(form, '✓ Sent! We got it and will reach out shortly.', true);
             form.reset();
           } else {
             throw new Error(res && res.message ? res.message : 'Unknown response');
@@ -89,7 +89,7 @@
           if (el) {
             el.innerHTML = 'Could not send automatically. ' +
               '<a href="' + mailto + '">Tap here to send by email</a> ' +
-              'or call <a href="tel:+19085608568">(908) 560-8568</a>';
+              '';
             el.style.color = '#b3261e';
           }
         })
