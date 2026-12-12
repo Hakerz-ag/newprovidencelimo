@@ -20,6 +20,9 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
+/* anchors must land below the sticky header, not beneath it */
+section[id] { scroll-margin-top: 118px; }
+form[id] { scroll-margin-top: 118px; }
 
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -88,7 +91,12 @@ a:hover { color: var(--blue-dark); }
 }
 .nav-toggle span {
   display: block; height: 2px; width: 22px; background: #fff; border-radius: 2px;
+  transition: transform .25s ease, opacity .2s ease;
 }
+/* hamburger morphs into an X when the menu is open */
+.nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 .navlinks {
   display: flex; align-items: center; gap: 1.1rem;
   width: 100%;
@@ -302,8 +310,11 @@ a:hover { color: var(--blue-dark); }
 /* ---------- nav toggle (mobile) ---------- */
 @media (max-width: 899px) {
   .nav-toggle { display: flex; }
+  /* toggle keeps its own top line; open links wrap below it */
+  .nav-inner { flex-wrap: wrap; }
   .navlinks {
     display: none;
+    width: 100%;
     flex-direction: column; align-items: stretch;
     padding: .5rem 0 .8rem; gap: 0;
   }
@@ -311,10 +322,13 @@ a:hover { color: var(--blue-dark); }
   .navlinks > a { padding: .75rem .2rem; border-bottom: 1px solid rgba(255,255,255,.1); }
   .navlinks > a:last-child { border-bottom: 0; margin-top: .5rem; text-align: center; }
   .navlinks > a.btn-sm { padding: .7rem; font-size: 1rem; }
+  /* resize handle is useless on touch */
+  form textarea { resize: none; }
 }
 
 /* ---------- motion safety ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .btn, .contact-line { transition: none; }
+  .nav-toggle span { transition: none; }
 }
