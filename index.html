@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=8">
+<link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
 
@@ -29,12 +29,9 @@
       <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle menu"><span></span><span></span><span></span></button>
       <div class="navlinks" id="navlinks">
         <a href="#services">Services</a>
-        <a href="#airports">Airports</a>
         <a href="#fleet">Fleet</a>
-        <a href="#why">Why Us</a>
         <a href="#reviews">Reviews</a>
         <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
         <a href="#quote" class="btn btn-accent btn-sm">Get a Quote</a>
       </div>
     </div>
@@ -92,15 +89,24 @@
     </div>
   </section>
 
+  <!-- VIDEO -->
+  <section class="section video-band" aria-label="Our service in motion">
+    <div class="wrap center">
+      <p class="eyebrow center">The experience</p>
+      <h2 class="center">See how we roll</h2>
+      <div class="video-frame">
+        <iframe src="https://www.youtube-nocookie.com/embed/HAHKij_Fk3Y?rel=0" title="New Providence Limo — the experience" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
   <!-- AIRPORT STRIP -->
-  <section class="airports">
+  <section id="airports" class="airports">
     <div class="wrap airports-grid">
       <div><strong>Newark EWR</strong><span>~15–20 min from New Providence</span></div>
       <div><strong>JFK</strong><span>~60–75 min · monitored</span></div>
       <div><strong>LaGuardia LGA</strong><span>~45–60 min · monitored</span></div>
-      <div><strong>Philadelphia PHL</strong><span>on request</span></div>
-      <div><strong>Westchester HPN</strong><span>on request</span></div>
-      <div><strong>Teterboro TEB</strong><span>private aviation</span></div>
+      <div><strong>On request</strong><span>PHL · HPN · Teterboro</span></div>
     </div>
   </section>
 
@@ -112,50 +118,25 @@
       <div class="cards services-grid">
         <article class="card">
           <div class="card-ico">🛬</div>
-          <h3>Airport Pickups</h3>
-          <p>We track your flight. Delayed? We're there anyway — we watch arrivals and adjust, with free wait time on international arrivals.</p>
-        </article>
-        <article class="card">
-          <div class="card-ico">🛫</div>
-          <h3>Airport Drop-offs</h3>
-          <p>Leave when you want. Early-morning EWR run? 4 AM curbside is a normal Tuesday for us. Text-ahead arrival confirmations.</p>
+          <h3>Airport Pickups &amp; Drop-offs</h3>
+          <p>We track your flight and adjust for delays — free wait time on international arrivals. Early-morning EWR runs are a normal Tuesday for us.</p>
         </article>
         <article class="card">
           <div class="card-ico">💼</div>
-          <h3>Corporate Travel</h3>
+          <h3>Corporate &amp; Business</h3>
           <p>Quiet, professional chauffeurs for executives and clients. Monthly billing &amp; business accounts available.</p>
         </article>
         <article class="card">
           <div class="card-ico">👶</div>
-          <h3>Family &amp; Group Travel</h3>
-          <p>Car seats on request, vans for the whole crew, generous luggage space. Vacation runs to EWR, JFK &amp; cruise ports.</p>
-        </article>
-        <article class="card">
-          <div class="card-ico">🎬</div>
-          <h3>Special Occasions</h3>
-          <p>Proms, nights out, weddings, birthdays — clean vehicles, punctual chauffeurs, reasonable rates.</p>
-        </article>
-        <article class="card">
-          <div class="card-ico">🏥</div>
-          <h3>Medical &amp; Errands</h3>
-          <p>Rides to appointments, treatments, and errands for when driving yourself isn't an option.</p>
+          <h3>Family &amp; Special Occasions</h3>
+          <p>Car seats on request, vans for the whole crew. Proms, weddings, nights out — clean cars, punctual chauffeurs.</p>
         </article>
       </div>
-    </div>
-  </section>
-
-  <!-- WHY US -->
-  <section id="why" class="section section-alt">
-    <div class="wrap">
-      <p class="eyebrow center">Why neighbors choose us</p>
-      <h2 class="center">Local, dependable, and honest</h2>
-      <div class="why-grid">
-        <div class="why-item"><strong>On-time, or we make it right</strong><p>Airport schedules don't forgive. We build in buffer time, watch traffic on 78 &amp; the Turnpike, and track your flight both ways.</p></div>
-        <div class="why-item"><strong>Fixed quotes</strong><p>The price we quote is the price you pay. No surge pricing, no "holiday adjusted" rate appearing on your receipt.</p></div>
-        <div class="why-item"><strong>Local drivers</strong><p>We live and drive here. New Providence, Summit, Berkeley Heights, Scotch Plains, Warren, Watchung — we know the streets and shortcuts.</p></div>
-        <div class="why-item"><strong>Clean, comfortable cars</strong><p>Sedans, SUVs &amp; vans that are detailed regularly and smoke-free. Water on request.</p></div>
-        <div class="why-item"><strong>Easy booking</strong><p>Use the form on this page and get a confirmation by text or email — whatever you prefer.</p></div>
-        <div class="why-item"><strong>Real people</strong><p>You talk to the same people who run the cars, not a call center three states away, and replies come fast.</p></div>
+      <div class="trust-strip">
+        <div><strong>On-time, or we make it right</strong><span>flight tracking both ways</span></div>
+        <div><strong>Fixed quotes</strong><span>no surge, no surprises</span></div>
+        <div><strong>Local drivers</strong><span>we live &amp; drive here</span></div>
+        <div><strong>Clean cars</strong><span>detailed regularly · water on request</span></div>
       </div>
     </div>
   </section>
@@ -231,9 +212,7 @@
       <h2 class="center">Common questions</h2>
       <details class="faq-item"><summary>How far in advance should I book?</summary><p>24–48 hours is ideal, but we regularly handle same-day runs — send us a quick message and ask. Early-morning departures (before 6 AM) are easiest to guarantee with a day's notice.</p></details>
       <details class="faq-item"><summary>What if my flight is delayed?</summary><p>We track it. If you're landing late, we know before you do. Your driver adjusts — that's part of the flat rate, not an extra charge.</p></details>
-      <details class="faq-item"><summary>Are your prices fixed?</summary><p>Yes. Every airport transfer is quoted as a flat, all-inclusive rate before your ride. Tolls and typical gratuity expectations are discussed upfront — no meter running, no surge.</p></details>
-      <details class="faq-item"><summary>Which airports do you serve?</summary><p>Newark (EWR) is our home base run, plus JFK, LaGuardia (LGA), Philadelphia (PHL), Westchester (HPN) and Teterboro (TEB) on request.</p></details>
-      <details class="faq-item"><summary>Can you do non-airport rides?</summary><p>Absolutely — point-to-point trips, corporate bookings, nights out, proms, medical appointments and hourly chauffeur service. Just ask.</p></details>
+      <details class="faq-item"><summary>Are your prices fixed?</summary><p>Yes. Every airport transfer is quoted as a flat, all-inclusive rate before your ride. No meter running, no surge.</p></details>
       <details class="faq-item"><summary>Do you offer child car seats?</summary><p>Yes — request at booking and we'll install the right seat for your child's age/weight. Please mention it when you request a quote.</p></details>
     </div>
   </section>
@@ -249,48 +228,16 @@
           <span class="contact-line"><span class="line-ico">📍</span><span><strong>New Providence, New Jersey</strong><small>Serving Union, Somerset, Morris &amp; Essex Counties</small></span></span>
         </div>
       </div>
-      <form class="quote-card compact" action="https://formsubmit.co/pranoymaz@gmail.com" method="POST">
-        <h3>Send us a message</h3>
-        <label for="c-name">Name</label>
-        <input id="c-name" name="name" type="text" required>
-        <label for="c-phone">Phone</label>
-        <input id="c-phone" name="phone" type="tel" required>
-        <label for="c-msg">Message</label>
-        <textarea id="c-msg" name="message" rows="4" required placeholder="How can we help?"></textarea>
-        <input type="hidden" name="_subject" value="💬 New message — newprovidencelimo.com contact form">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_autoresponse" value="Thanks! New Providence Limo received your message and will get back to you shortly. Urgent? Call/text (908) 560-8568.">
-        <button class="btn btn-accent btn-block" type="submit">Send Message</button>
-        <p class="form-status" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section class="final-cta">
-    <div class="wrap center">
-      <h2>Flying soon? Get your flat quote first.</h2>
-      <p>One call gets you a firm price and a confirmed pickup. No signup, no app, no games.</p>
-      <a href="#quote" class="btn btn-light btn-lg">Get a Quote</a>
     </div>
   </section>
 
 </main>
 
 <footer class="site-footer">
-  <div class="wrap footer-grid">
+  <div class="wrap footer-grid slim">
     <div>
       <a class="brand" href="#top"><span class="brand-mark">PL</span><span class="brand-text"><strong>New Providence Limo</strong><small>Airport &amp; Executive Transportation</small></span></a>
       <p class="footer-tag">Dependable limo &amp; car service from New Providence, NJ to Newark EWR, JFK, LaGuardia &amp; beyond. Fixed quotes, flight tracking, local drivers.</p>
-    </div>
-    <div>
-      <h4>Service area</h4>
-      <ul><li>New Providence</li><li>Summit</li><li>Berkeley Heights</li><li>Scotch Plains</li><li>Warren · Watchung</li><li>Mountainside</li><li>Chatham · Madison</li></ul>
-    </div>
-    <div>
-      <h4>Quick links</h4>
-      <ul><li><a href="#services">Services</a></li><li><a href="#airports">Airports</a></li><li><a href="#fleet">Fleet</a></li><li><a href="#quote">Get a Quote</a></li><li><a href="#contact">Contact</a></li></ul>
     </div>
     <div>
       <h4>Contact</h4>

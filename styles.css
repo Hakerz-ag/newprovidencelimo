@@ -214,6 +214,27 @@ a:hover { color: var(--blue-dark); }
 .card-vehicle h3 { margin: 0 0 .35rem; }
 /* tall near-square source: bias crop toward grille, not roof */
 .card-vehicle img.suv-shot { object-position: center 68%; }
+/* ---------- trust strip (Ridelux-style slim reassurance row) ---------- */
+.trust-strip {
+  display: grid; gap: .8rem; margin-top: 1.4rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+.trust-strip div {
+  background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: .8rem 1rem; display: flex; flex-direction: column; gap: .15rem;
+}
+.trust-strip strong { font-size: .95rem; color: var(--text); }
+.trust-strip span { font-size: .85rem; color: var(--muted); }
+/* ---------- video band ---------- */
+.video-frame {
+  position: relative; width: 100%; max-width: 880px; margin: 1.4rem auto 0;
+  aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden;
+  box-shadow: 0 10px 40px rgba(13,43,82,.18);
+  background: #000;
+}
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.footer-grid.slim { grid-template-columns: 1.4fr 1fr; }
+@media (max-width: 899px) { .footer-grid.slim { grid-template-columns: 1fr; } }
 
 /* ---------- why grid ---------- */
 .why-grid {
