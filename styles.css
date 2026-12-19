@@ -206,6 +206,14 @@ a:hover { color: var(--blue-dark); }
 .services-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 280px)); justify-content: center; }
 .card-ico { font-size: 1.7rem; margin-bottom: .5rem; }
 .card p { color: var(--muted); font-size: .95rem; }
+/* ---------- vehicle photo cards ---------- */
+.cards.four { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.card-vehicle { padding: 0; overflow: hidden; }
+.card-vehicle img { display: block; width: 100%; height: 190px; object-fit: cover; }
+.card-vehicle .card-body { padding: 1.2rem 1.4rem 1.4rem; }
+.card-vehicle h3 { margin: 0 0 .35rem; }
+/* tall near-square source: bias crop toward grille, not roof */
+.card-vehicle img.suv-shot { object-position: center 68%; }
 
 /* ---------- why grid ---------- */
 .why-grid {
