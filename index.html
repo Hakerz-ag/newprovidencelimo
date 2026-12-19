@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 
@@ -46,14 +46,14 @@
       <div class="hero-copy">
         <p class="eyebrow">Serving New Providence, NJ &amp; surrounding towns</p>
         <h1>Airport rides that <em>show up on&nbsp;time.</em> Every&nbsp;time.</h1>
-        <p class="hero-sub">Door-to-terminal limo &amp; car service from New Providence, Summit, Berkeley Heights, Scotch Plains &amp; nearby towns to Newark (EWR), JFK, LaGuardia and beyond. Flight tracking. Fixed quotes. No surge pricing.</p>
+        <p class="hero-sub">Door-to-terminal airport car service — Newark, JFK, LaGuardia. Flight tracking, fixed quotes, no surge.</p>
         <div class="hero-cta">
           <a href="#quote" class="btn btn-accent btn-lg">Get an Instant Quote</a>
         </div>
         <ul class="hero-points">
-          <li>✓ Flight tracking on every airport pickup</li>
-          <li>✓ Fixed, all-inclusive quotes — no surge, no surprises</li>
-          <li>✓ sedans · SUVs · Vans for the whole family</li>
+          <li>✓ Flight tracking</li>
+          <li>✓ Fixed all-inclusive quotes</li>
+          <li>✓ Sedans · SUVs · Vans</li>
         </ul>
       </div>
 
@@ -95,7 +95,10 @@
       <p class="eyebrow center">The experience</p>
       <h2 class="center">See how we roll</h2>
       <div class="video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/HAHKij_Fk3Y?rel=0" title="New Providence Limo — the experience" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <video-facade id="videoFacade">
+          <img src="img/video-poster.jpg" alt="Chauffeur holding the door of a black SUV at a hotel entrance — New Providence Limo video" width="960" height="540">
+          <button class="video-play" aria-label="Play video: New Providence Limo — the experience">▶</button>
+        </video-facade>
       </div>
     </div>
   </section>
@@ -210,10 +213,10 @@
     <div class="wrap narrow">
       <p class="eyebrow center">FAQ</p>
       <h2 class="center">Common questions</h2>
-      <details class="faq-item"><summary>How far in advance should I book?</summary><p>24–48 hours is ideal, but we regularly handle same-day runs — send us a quick message and ask. Early-morning departures (before 6 AM) are easiest to guarantee with a day's notice.</p></details>
-      <details class="faq-item"><summary>What if my flight is delayed?</summary><p>We track it. If you're landing late, we know before you do. Your driver adjusts — that's part of the flat rate, not an extra charge.</p></details>
-      <details class="faq-item"><summary>Are your prices fixed?</summary><p>Yes. Every airport transfer is quoted as a flat, all-inclusive rate before your ride. No meter running, no surge.</p></details>
-      <details class="faq-item"><summary>Do you offer child car seats?</summary><p>Yes — request at booking and we'll install the right seat for your child's age/weight. Please mention it when you request a quote.</p></details>
+      <details class="faq-item"><summary>How far in advance should I book?</summary><p>24–48 hours is ideal, but same-day runs are normal — just ask. Early-morning departures are easiest to guarantee with a day's notice.</p></details>
+      <details class="faq-item"><summary>What if my flight is delayed?</summary><p>We track it. Your driver adjusts — included in the flat rate, not an extra charge.</p></details>
+      <details class="faq-item"><summary>Are your prices fixed?</summary><p>Yes. Flat, all-inclusive rate quoted before your ride. No meter, no surge.</p></details>
+      <details class="faq-item"><summary>Do you offer child car seats?</summary><p>Yes — mention it when you request a quote and we'll install the right seat.</p></details>
     </div>
   </section>
 
@@ -225,9 +228,31 @@
         <p class="contact-lede">Tell us about your trip — quotes come back fast, usually within minutes.</p>
         <div class="contact-lines">
           <a href="mailto:pranoymaz@gmail.com" class="contact-line"><span class="line-ico">✉️</span><span><strong>pranoymaz@gmail.com</strong><small>For bookings, invoices &amp; general questions</small></span></a>
-          <span class="contact-line"><span class="line-ico">📍</span><span><strong>New Providence, New Jersey</strong><small>Serving Union, Somerset, Morris &amp; Essex Counties</small></span></span>
+          <span class="contact-line"><span class="line-ico gold-pin">📍</span><span><strong>New Providence, New Jersey</strong></span></span>
         </div>
       </div>
+      <form class="quote-card compact" action="https://formsubmit.co/pranoymaz@gmail.com" method="POST">
+        <h2>Request a Quote</h2>
+        <label for="c-name">Name</label>
+        <input id="c-name" name="name" type="text" required placeholder="Your name">
+        <label for="c-phone">Phone</label>
+        <input id="c-phone" name="phone" type="tel" required placeholder="(908) 555-1234">
+        <label for="c-date">Pickup Date &amp; Time</label>
+        <input id="c-date" name="pickup" type="datetime-local" required>
+        <label for="c-trip">Trip</label>
+        <select id="c-trip" name="trip" required>
+          <option value="" disabled selected>Select trip type</option>
+          <option>To Newark (EWR)</option>
+          <option>To JFK</option>
+          <option>To LaGuardia (LGA)</option>
+          <option>From airport → home/hotel</option>
+          <option>Point-to-point / other</option>
+        </select>
+        <input type="hidden" name="_subject" value="🚘 New quote request — newprovidencelimo.com">
+        <input type="hidden" name="_captcha" value="false">
+        <button class="btn btn-accent btn-block" type="submit">Send My Request</button>
+        <p class="form-status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 
@@ -237,7 +262,6 @@
   <div class="wrap footer-grid slim">
     <div>
       <a class="brand" href="#top"><span class="brand-mark">PL</span><span class="brand-text"><strong>New Providence Limo</strong><small>Airport &amp; Executive Transportation</small></span></a>
-      <p class="footer-tag">Dependable limo &amp; car service from New Providence, NJ to Newark EWR, JFK, LaGuardia &amp; beyond. Fixed quotes, flight tracking, local drivers.</p>
     </div>
     <div>
       <h4>Contact</h4>
@@ -249,6 +273,17 @@
   </div>
 </footer>
 
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
+<script>
+  // click-to-play: swap facade for the YouTube iframe on demand
+  (function () {
+    var f = document.getElementById('videoFacade');
+    if (!f) return;
+    function play() {
+      f.outerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/HAHKij_Fk3Y?rel=0&autoplay=1" title="New Providence Limo — the experience" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>';
+    }
+    f.addEventListener('click', play);
+  })();
+</script>
 </body>
 </html>
