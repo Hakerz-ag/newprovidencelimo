@@ -1,7 +1,7 @@
 /* ============================================================
    New Providence Limo — Apple-system rebuild (DESIGN-3.md)
    Photography-first tiles, single Action Blue, pill CTAs,
-   hairline utility cards, one product shadow. No gradients.
+   hairline cards, one product shadow. Zero CSS gradients.
    ============================================================ */
 
 :root {
@@ -103,18 +103,7 @@ a:hover { text-decoration: underline; }
 .btn-block { width: 100%; }
 .btn-sm { font-size: 14px; padding: 7px 16px; }
 
-/* ---------- two-row nav (global black + frosted sub-nav) ---------- */
-.global-nav {
-  background: var(--black);
-  height: 44px;
-  display: flex; align-items: center;
-}
-.global-nav .wrap { display: flex; align-items: center; gap: 22px; }
-.global-nav a {
-  color: rgba(255,255,255,.85);
-  font-size: 12px; letter-spacing: -0.12px;
-}
-.global-nav a:hover { color: #fff; text-decoration: none; }
+/* ---------- one sleek bar: frosted, sticky, single row ---------- */
 
 .sub-nav {
   position: sticky; top: 0; z-index: 50;
@@ -244,10 +233,16 @@ a:hover { text-decoration: underline; }
 .card-ico { display: none; }    /* Apple: icons don't announce; copy carries it */
 
 .trust-strip {
-  display: grid; gap: 16px; margin-top: 44px;
+  display: grid; gap: 20px; margin-top: 44px;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
 }
-.trust-strip div { display: flex; flex-direction: column; gap: .15rem; }
+.trust-strip div {
+  background: var(--canvas);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-lg);
+  padding: var(--s-card);
+  display: flex; flex-direction: column; gap: .15rem;
+}
 .trust-strip strong { font-size: 14px; font-weight: 600; letter-spacing: -0.224px; color: var(--ink); }
 .trust-strip span { font-size: 12px; letter-spacing: -0.12px; color: var(--muted-48); }
 
@@ -386,9 +381,8 @@ video-facade:hover .video-play { transform: translate(-50%, -50%) scale(1.05); }
 }
 @media (max-width: 899px) {
   .tile { padding: 56px 0; }
-  .global-nav { display: none; }              /* nav collapses: sub-nav is the bar */
-  .sub-nav { height: auto; min-height: 72px; }
-  .sub-nav .wrap { height: auto; min-height: 72px; flex-wrap: wrap; padding-bottom: 6px; }
+  .sub-nav { height: auto; min-height: 64px; }
+  .sub-nav .wrap { height: auto; min-height: 64px; flex-wrap: wrap; padding-bottom: 6px; }
   .sub-links { display: none; }
   .sub-nav .wrap > .btn { display: none; }    /* header pill moves inside the tray */
   .brand-text small { display: none; }        /* tagline crowds the bar on mobile */
