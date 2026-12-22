@@ -11,171 +11,153 @@
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=11">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap topbar">
+<!-- global utility bar: pure black, quiet links -->
+<div class="global-nav">
+  <div class="wrap">
+    <a href="#airports">Newark EWR</a>
+    <a href="#airports">JFK</a>
+    <a href="#airports">LaGuardia LGA</a>
+    <a href="#contact" style="margin-left:auto">Contact</a>
+  </div>
+</div>
+
+<!-- frosted sub-nav -->
+<header class="sub-nav">
+  <div class="wrap">
     <a class="brand" href="#top" aria-label="New Providence Limo home">
-      <span class="brand-mark">PL</span>
+      <span class="brand-mark">NPL</span>
       <span class="brand-text"><strong>New Providence Limo</strong><small>Airport &amp; Executive Transportation</small></span>
     </a>
-    
-  </div>
-  <nav class="nav" aria-label="Main">
-    <div class="wrap nav-inner">
-      <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-      <div class="navlinks" id="navlinks">
-        <a href="#services">Services</a>
-        <a href="#fleet">Fleet</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
-        <a href="#quote" class="btn btn-accent btn-sm">Get a Quote</a>
-      </div>
+    <nav class="sub-links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <div class="navlinks" id="navlinks">
+      <a href="#services">Services</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="#quote" class="btn btn-accent cta-mobile">Get a Quote</a>
     </div>
-  </nav>
+    <a href="#quote" class="btn btn-sm btn-ghost">Get a Quote</a>
+  </div>
 </header>
 
 <main id="top">
 
-  <!-- HERO -->
+  <!-- HERO: cinematic photo, headline ends with a period, frosted trust strip -->
   <section class="hero">
-    <div class="wrap hero-grid">
+    <div class="hero-media" aria-hidden="true">
+      <img src="img/video-poster.jpg" alt="" width="960" height="540">
+    </div>
+    <div class="hero-inner wrap wide">
       <div class="hero-copy">
-        <p class="eyebrow">Serving New Providence, NJ &amp; surrounding towns</p>
-        <h1>Airport rides that <em>show up on&nbsp;time.</em> Every&nbsp;time.</h1>
-        <p class="hero-sub">Door-to-terminal airport car service — Newark, JFK, LaGuardia. Flight tracking, fixed quotes, no surge.</p>
-        <div class="hero-cta">
-          <a href="#quote" class="btn btn-accent btn-lg">Get an Instant Quote</a>
-        </div>
-        <ul class="hero-points">
-          <li>✓ Flight tracking</li>
-          <li>✓ Fixed all-inclusive quotes</li>
-          <li>✓ Sedans · SUVs · Vans</li>
-        </ul>
+        <h1>Your chauffeur awaits.</h1>
+        <p class="hero-sub">Door-to-terminal car service from New Providence, NJ.</p>
       </div>
-
-      <form class="quote-card" id="quote" action="https://formsubmit.co/pranoymaz@gmail.com" method="POST">
-        <h2>Request a Quote</h2>
-        <p class="form-note">Sent straight to our team — we reply fast.</p>
-        <label for="f-name">Name</label>
-        <input id="f-name" name="name" type="text" required placeholder="Your name">
-        <label for="f-phone">Phone</label>
-        <input id="f-phone" name="phone" type="tel" required placeholder="(908) 555-1234">
-        <label for="f-email">Email</label>
-        <input id="f-email" name="email" type="email" placeholder="you@email.com">
-        <label for="f-date">Pickup Date &amp; Time</label>
-        <input id="f-date" name="pickup" type="datetime-local" required>
-        <label for="f-trip">Trip</label>
-        <select id="f-trip" name="trip" required>
-          <option value="" disabled selected>Select trip type</option>
-          <option>To Newark (EWR)</option>
-          <option>To JFK</option>
-          <option>To LaGuardia (LGA)</option>
-          <option>From airport → home/hotel</option>
-          <option>Point-to-point / other</option>
-        </select>
-        <label for="f-msg">Details</label>
-        <textarea id="f-msg" name="message" rows="3" placeholder="# passengers, flight #, addresses…"></textarea>
-        <input type="hidden" name="_subject" value="🚘 New quote request — newprovidencelimo.com">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_autoresponse" value="Thanks! New Providence Limo received your request and will call/text you shortly. For anything urgent: (908) 560-8568.">
-        <button class="btn btn-accent btn-block" type="submit">Send My Request</button>
-        <p class="form-status" aria-live="polite"></p>
-      </form>
+      <div class="hero-strip">
+        <ul>
+          <li>Flight tracking</li>
+          <li>Fixed all-inclusive quotes</li>
+          <li>Sedans · SUVs · Vans</li>
+        </ul>
+        <a href="#quote" class="btn btn-lg btn-accent">Get an Instant Quote</a>
+      </div>
     </div>
   </section>
 
-  <!-- VIDEO -->
-  <section class="section video-band" aria-label="Our service in motion">
+  <!-- VIDEO: dark tile with an Apple-style player -->
+  <section class="tile tile-dark-2" aria-label="Our service in motion">
     <div class="wrap center">
-      <p class="eyebrow center">The experience</p>
-      <h2 class="center">See how we roll</h2>
+      <h2>See how we roll</h2>
       <div class="video-frame">
         <video-facade id="videoFacade">
           <img src="img/video-poster.jpg" alt="Chauffeur holding the door of a black SUV at a hotel entrance — New Providence Limo video" width="960" height="540">
           <button class="video-play" aria-label="Play video: New Providence Limo — the experience">▶</button>
         </video-facade>
       </div>
+      <div class="airport-row" id="airports">
+        <span><strong>Newark EWR</strong> · 15–20 min</span>
+        <span><strong>JFK</strong> · 60–75 min, monitored</span>
+        <span><strong>LaGuardia</strong> · 45–60 min, monitored</span>
+        <span><strong>On request</strong> · PHL · HPN · Teterboro</span>
+      </div>
     </div>
   </section>
 
-  <!-- AIRPORT STRIP -->
-  <section id="airports" class="airports">
-    <div class="wrap airports-grid">
-      <div><strong>Newark EWR</strong><span>~15–20 min from New Providence</span></div>
-      <div><strong>JFK</strong><span>~60–75 min · monitored</span></div>
-      <div><strong>LaGuardia LGA</strong><span>~45–60 min · monitored</span></div>
-      <div><strong>On request</strong><span>PHL · HPN · Teterboro</span></div>
-    </div>
-  </section>
-
-  <!-- SERVICES -->
-  <section id="services" class="section">
+  <!-- SERVICES: white utility tile -->
+  <section id="services" class="tile tile-white">
     <div class="wrap">
-      <p class="eyebrow center">What we do</p>
-      <h2 class="center">Airport transfers are our specialty</h2>
-      <div class="cards services-grid">
+      <div class="section-head">
+        <h2>Airport transfers are our specialty</h2>
+        <p>The door is opened for you. Your flight is tracked. The rate was fixed before you got in.</p>
+      </div>
+      <div class="cards">
         <article class="card">
-          <div class="card-ico">🛬</div>
           <h3>Airport Pickups &amp; Drop-offs</h3>
           <p>We track your flight and adjust for delays — free wait time on international arrivals. Early-morning EWR runs are a normal Tuesday for us.</p>
         </article>
         <article class="card">
-          <div class="card-ico">💼</div>
           <h3>Corporate &amp; Business</h3>
           <p>Quiet, professional chauffeurs for executives and clients. Monthly billing &amp; business accounts available.</p>
         </article>
         <article class="card">
-          <div class="card-ico">👶</div>
           <h3>Family &amp; Special Occasions</h3>
           <p>Car seats on request, vans for the whole crew. Proms, weddings, nights out — clean cars, punctual chauffeurs.</p>
         </article>
       </div>
       <div class="trust-strip">
-        <div><strong>On-time, or we make it right</strong><span>flight tracking both ways</span></div>
-        <div><strong>Fixed quotes</strong><span>no surge, no surprises</span></div>
-        <div><strong>Local drivers</strong><span>we live &amp; drive here</span></div>
-        <div><strong>Clean cars</strong><span>detailed regularly · water on request</span></div>
+        <div><strong>On-time, or we make it right</strong><span>Flight tracking, both ways</span></div>
+        <div><strong>Fixed quotes</strong><span>No surge, no surprises</span></div>
+        <div><strong>Local drivers</strong><span>We live and drive here</span></div>
+        <div><strong>Clean cars</strong><span>Detailed regularly · water on request</span></div>
       </div>
     </div>
   </section>
 
-  <!-- FLEET -->
-  <section id="fleet" class="section">
-    <div class="wrap">
-      <p class="eyebrow center">Our fleet</p>
-      <h2 class="center">The right size for every trip</h2>
+  <!-- FLEET: parchment product tile -->
+  <section id="fleet" class="tile tile-parchment">
+    <div class="wrap wide">
+      <div class="section-head">
+        <h2>The right size for every trip</h2>
+        <p>Every vehicle is black-on-black, detailed before each ride, and stocked with water on request.</p>
+      </div>
       <div class="cards four">
         <article class="card card-vehicle">
           <img src="img/fleet-sedan.jpg" alt="Black Cadillac XTS executive sedan" loading="lazy" width="995" height="746">
           <div class="card-body">
             <h3>Sedan</h3>
-            <p>Up to 3 passengers · 3 bags<br>Executive travel, couples, solo business runs. Comfortable, quiet, clean.</p>
+            <p><span class="spec">Up to 3 passengers · 3 bags</span><br>Executive travel, couples, solo business runs. Comfortable, quiet, clean.</p>
           </div>
         </article>
         <article class="card card-vehicle">
           <img src="img/fleet-suv.jpg" alt="Black Chevrolet Suburban — our actual SUV at Newark airport" loading="lazy" width="343" height="380" class="suv-shot">
           <div class="card-body">
             <h3>SUV</h3>
-            <p>Up to 6 passengers · 5–6 bags<br>Families, big luggage, winter roads. Chevy Suburban–class comfort.</p>
+            <p><span class="spec">Up to 6 passengers · 5–6 bags</span><br>Families, big luggage, winter roads. Chevy Suburban–class comfort.</p>
           </div>
         </article>
         <article class="card card-vehicle">
           <img src="img/fleet-escalade.jpg" alt="Black Cadillac Escalade ESV with illuminated crest" loading="lazy" width="1002" height="751">
           <div class="card-body">
             <h3>Cadillac Escalade</h3>
-            <p>Up to 6 passengers · premium option<br>The flagship ride — ESV space, Cadillac comfort, arrive in style.</p>
+            <p><span class="spec">Up to 6 passengers · premium option</span><br>The flagship ride — ESV space, Cadillac comfort, arrive in style.</p>
           </div>
         </article>
         <article class="card card-vehicle">
           <img src="img/fleet-van.jpg" alt="Black GMC Savana luxury conversion van" loading="lazy" width="1218" height="914">
           <div class="card-body">
             <h3>Van</h3>
-            <p>Up to 10 passengers · room for gear<br>Group airport transfers, corporate teams, wedding parties.</p>
+            <p><span class="spec">Up to 10 passengers · room for gear</span><br>Group airport transfers, corporate teams, wedding parties.</p>
           </div>
         </article>
         <!-- Photos: SUV frame from client video (their vehicle); sedan/escalade/van CC BY-SA Wikimedia -->
@@ -183,11 +165,12 @@
     </div>
   </section>
 
-  <!-- REVIEWS -->
-  <section id="reviews" class="section section-alt">
+  <!-- REVIEWS: white tile -->
+  <section id="reviews" class="tile tile-white">
     <div class="wrap">
-      <p class="eyebrow center">Reviews</p>
-      <h2 class="center">Word of mouth is our best ad</h2>
+      <div class="section-head">
+        <h2>Word of mouth is our best ad</h2>
+      </div>
       <div class="cards three">
         <article class="card review">
           <p class="stars">★★★★★</p>
@@ -208,11 +191,12 @@
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section id="faq" class="section">
+  <!-- FAQ: white utility -->
+  <section id="faq" class="tile tile-white">
     <div class="wrap narrow">
-      <p class="eyebrow center">FAQ</p>
-      <h2 class="center">Common questions</h2>
+      <div class="section-head">
+        <h2>Common questions</h2>
+      </div>
       <details class="faq-item"><summary>How far in advance should I book?</summary><p>24–48 hours is ideal, but same-day runs are normal — just ask. Early-morning departures are easiest to guarantee with a day's notice.</p></details>
       <details class="faq-item"><summary>What if my flight is delayed?</summary><p>We track it. Your driver adjusts — included in the flat rate, not an extra charge.</p></details>
       <details class="faq-item"><summary>Are your prices fixed?</summary><p>Yes. Flat, all-inclusive rate quoted before your ride. No meter, no surge.</p></details>
@@ -220,8 +204,8 @@
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="section section-dark">
+  <!-- CONTACT: dark tile -->
+  <section id="contact" class="tile tile-dark">
     <div class="wrap contact-grid">
       <div class="contact-info">
         <h2>Get in touch</h2>
@@ -231,7 +215,7 @@
           <span class="contact-line"><span class="line-ico gold-pin">📍</span><span><strong>New Providence, New Jersey</strong></span></span>
         </div>
       </div>
-      <form class="quote-card compact" action="https://formsubmit.co/pranoymaz@gmail.com" method="POST">
+      <form id="quote" class="quote-card compact" action="https://formsubmit.co/pranoymaz@gmail.com" method="POST">
         <h2>Request a Quote</h2>
         <label for="c-name">Name</label>
         <input id="c-name" name="name" type="text" required placeholder="Your name">
@@ -258,10 +242,11 @@
 
 </main>
 
+<!-- parchment footer -->
 <footer class="site-footer">
   <div class="wrap footer-grid slim">
     <div>
-      <a class="brand" href="#top"><span class="brand-mark">PL</span><span class="brand-text"><strong>New Providence Limo</strong><small>Airport &amp; Executive Transportation</small></span></a>
+      <a class="brand" href="#top"><span class="brand-mark">NPL</span><span class="brand-text"><strong>New Providence Limo</strong><small>Airport &amp; Executive Transportation</small></span></a>
     </div>
     <div>
       <h4>Contact</h4>
