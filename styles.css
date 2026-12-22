@@ -236,7 +236,7 @@ a:hover { text-decoration: underline; }
 .pipeline-card {
   background: #f7f9fb;
   border-radius: var(--r-lg);
-  padding: clamp(28px, 4vw, 52px) clamp(20px, 3vw, 44px);
+  padding: clamp(32px, 4.5vw, 64px) clamp(24px, 4vw, 56px);
   display: grid; gap: 44px;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
 }
@@ -263,16 +263,18 @@ a:hover { text-decoration: underline; }
 }
 
 .trust-strip {
-  display: grid; gap: 20px; margin-top: 44px;
+  display: grid; gap: 24px; margin-top: 52px;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
 }
 .trust-strip div {
   background: var(--canvas);
   border: 1px solid var(--hairline);
   border-radius: var(--r-lg);
-  padding: var(--s-card);
-  display: flex; flex-direction: column; gap: .15rem;
+  padding: 26px var(--s-card);
+  display: flex; flex-direction: column; gap: .35rem;
 }
+.perk-ico { width: 48px; height: 48px; border-radius: 12px; }
+.perk-ico svg { width: 21px; height: 21px; }
 .trust-strip strong { font-size: 14px; font-weight: 600; letter-spacing: -0.224px; color: var(--ink); }
 .trust-strip span { font-size: 12px; letter-spacing: -0.12px; color: var(--muted-48); }
 
