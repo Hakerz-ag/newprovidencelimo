@@ -270,13 +270,14 @@ a:hover { text-decoration: underline; }
   background: var(--canvas);
   border: 1px solid var(--hairline);
   border-radius: var(--r-lg);
-  padding: 26px var(--s-card);
-  display: flex; flex-direction: column; gap: .35rem;
+  padding: 26px 20px;
+  display: flex; flex-direction: column; align-items: center;
+  text-align: center; gap: 10px;
 }
 .perk-ico { width: 48px; height: 48px; border-radius: 12px; }
 .perk-ico svg { width: 21px; height: 21px; }
 .trust-strip strong { font-size: 14px; font-weight: 600; letter-spacing: -0.224px; color: var(--ink); }
-.trust-strip span { font-size: 12px; letter-spacing: -0.12px; color: var(--muted-48); }
+.trust-strip span { font-size: 12px; letter-spacing: -0.12px; color: var(--muted-48); text-wrap: balance; }
 
 /* ---------- fleet: product tiles, THE one shadow ---------- */
 .card-vehicle { padding: 0; overflow: hidden; background: var(--canvas); }
