@@ -250,9 +250,9 @@ a:hover { text-decoration: underline; }
   width: 58px; height: 58px; flex: none;
   display: grid; place-items: center;
   border-radius: 14px;
-  background: linear-gradient(180deg, #f97316, #ea580c);
+  background: linear-gradient(180deg, #2c2c2e, #1d1d1f);
   color: #fff;
-  box-shadow: 0 6px 16px rgba(234, 88, 12, .28);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
   margin-bottom: 6px;
 }
 .pipe-ico svg { width: 26px; height: 26px; }
