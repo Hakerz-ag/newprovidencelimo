@@ -166,6 +166,12 @@ a:hover { text-decoration: underline; }
   padding-top: clamp(64px, 10vh, 120px);
 }
 .hero-copy { text-align: center; padding: 0 20px; }
+.hero-kicker {
+  color: #fff; font-size: 13px; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase;
+  text-shadow: 0 1px 14px rgba(0,0,0,.6);
+  margin: 0 0 10px;
+}
 .hero-copy h1 { color: #fff; text-shadow: 0 2px 34px rgba(0,0,0,.6), 0 1px 6px rgba(0,0,0,.45); }
 .hero-sub {
   color: rgba(255,255,255,.9);
@@ -191,11 +197,16 @@ a:hover { text-decoration: underline; }
   list-style: none;
   display: flex; flex-wrap: wrap; gap: 8px 22px;
   font-size: 14px; letter-spacing: -0.224px; color: var(--ink);
+  flex: 1 1 auto; margin-right: 8px;
 }
 .hero-strip li { display: flex; align-items: center; gap: 7px; }
 .hero-strip li::before {
   content: "✓"; color: var(--primary); font-weight: 700;
 }
+/* desktop stat lockup: big blue 27 + one-line label, never wraps */
+.hero-years { flex: none; display: flex; align-items: center; gap: 10px; padding-left: 22px; border-left: 1px solid rgba(0,0,0,.08); margin-right: 8px; }
+.hero-years .year-num { font-size: 40px; font-weight: 600; letter-spacing: -1.5px; color: var(--blue); line-height: 1; }
+.hero-years small { font-size: 13px; line-height: 1.2; color: #6e6e73; font-weight: 500; white-space: nowrap; }
 .hero-strip .btn { flex: none; }
 
 /* ---------- full-bleed tiles; the color change is the divider ---------- */
@@ -431,6 +442,9 @@ video-facade:hover .video-play { transform: translate(-50%, -50%) scale(1.05); }
   .sub-nav .cta-mobile { display: block; margin: 16px auto 6px; padding: 12px 34px; color: #fff; }
   .hero-strip { flex-direction: column; align-items: stretch; text-align: center; }
   .hero-strip ul { justify-content: center; }
+  .hero-years { display: flex; align-items: center; justify-content: center; gap: 8px; padding-top: 4px; }
+  .hero-years .year-num { font-size: 34px; font-weight: 700; letter-spacing: -1px; color: var(--blue); line-height: 1; }
+  .hero-years small { font-size: 12px; line-height: 1.25; color: var(--ink); font-weight: 600; white-space: nowrap; }
   .hero-strip .btn { width: 100%; }
 }
 @media (min-width: 900px) {
