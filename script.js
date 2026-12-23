@@ -81,7 +81,7 @@
           var body = '';
           var fd2 = new FormData(form);
           fd2.forEach(function (v, k) { if (!k.startsWith('_')) body += k + ': ' + v + '\n'; });
-          var mailto = 'mailto:pranoymaz@gmail.com' +
+          var mailto = 'mailto:Newprovidencelimo@gmail.com' +
             '?subject=' + encodeURIComponent('Website message — New Providence Limo') +
             '&body=' + encodeURIComponent(body.trim());
           setStatus(form, '', false);
