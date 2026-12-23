@@ -238,16 +238,30 @@
         <input id="c-name" name="name" type="text" required placeholder="Your name">
         <label for="c-phone">Phone</label>
         <input id="c-phone" name="phone" type="tel" required placeholder="(908) 555-1234">
+        <label for="c-pickup-address">Pickup Address</label>
+        <input id="c-pickup-address" name="pickup_address" type="text" required placeholder="Street, town (e.g. 123 Main St, New Providence)">
+        <label for="c-dropoff-address">Drop-off Address</label>
+        <input id="c-dropoff-address" name="dropoff_address" type="text" placeholder="Airport terminal, hotel, or address">
         <label for="c-date">Pickup Date &amp; Time</label>
         <input id="c-date" name="pickup" type="datetime-local" required>
-        <label for="c-trip">Trip</label>
-        <select id="c-trip" name="trip" required>
-          <option value="" disabled selected>Select trip type</option>
-          <option>To Newark (EWR)</option>
-          <option>To JFK</option>
-          <option>To LaGuardia (LGA)</option>
-          <option>From airport → home/hotel</option>
-          <option>Point-to-point / other</option>
+        <label for="c-passengers">Number of Passengers</label>
+        <select id="c-passengers" name="passengers" required>
+          <option value="" disabled selected>Select</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5</option>
+          <option>6</option>
+          <option>7</option>
+        </select>
+        <label for="c-luggage">Luggage (optional)</label>
+        <select id="c-luggage" name="luggage">
+          <option value="" selected>Not sure yet</option>
+          <option>Carry-on only</option>
+          <option>1–2 bags</option>
+          <option>3–4 bags</option>
+          <option>5+ bags</option>
         </select>
         <input type="hidden" name="_subject" value="🚘 New quote request — newprovidencelimo.com">
         <input type="hidden" name="_captcha" value="false">
