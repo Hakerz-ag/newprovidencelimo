@@ -130,19 +130,21 @@ a:hover { text-decoration: underline; }
 .sub-links { display: flex; align-items: center; gap: 20px; margin-left: auto; }
 .sub-links > a { font-size: 14px; letter-spacing: -0.224px; color: var(--ink); }
 .sub-links > a:hover { color: var(--primary); text-decoration: none; }
-/* top-right credential badge: years + reliability, in a quiet blue pill */
+/* top-right credential badge: LARGE — big blue 27 + hairline dot + Super Reliable */
 .nav-badge {
-  display: inline-flex; align-items: center; gap: 7px;
-  font-size: 14px; font-weight: 600; letter-spacing: -0.224px;
+  display: inline-flex; align-items: center; gap: 9px;
   color: var(--ink);
   background: rgba(0, 102, 204, .08);
   border: 1px solid rgba(0, 102, 204, .18);
-  border-radius: 999px;
-  padding: 7px 16px;
+  border-radius: 18px;
+  padding: 8px 18px 8px 12px;
   white-space: nowrap;
+  margin-left: auto;
 }
-.nav-badge strong { font-weight: 700; color: var(--primary); }
-.nav-badge .star { color: var(--primary); font-size: 13px; }
+.nav-badge .year-big { font-size: 30px; font-weight: 700; letter-spacing: -1.2px; color: var(--primary); line-height: .9; }
+.nav-badge .year-label { font-size: 10.5px; line-height: 1.15; color: #6e6e73; font-weight: 600; }
+.nav-badge .badge-dot { width: 4px; height: 4px; border-radius: 50%; background: #6e6e73; margin: 0 3px; }
+.nav-badge .badge-word { font-size: 14px; font-weight: 600; letter-spacing: -0.224px; }
 .sub-nav .btn { margin-left: 4px; }
 .nav-toggle {
   display: none; background: none; border: 0; cursor: pointer;
@@ -177,14 +179,9 @@ a:hover { text-decoration: underline; }
   display: flex; flex-direction: column; justify-content: space-between;
   min-height: min(92vh, 860px);
   padding-top: clamp(64px, 10vh, 120px);
+  padding-bottom: 20px;
 }
 .hero-copy { text-align: center; padding: 0 20px; }
-.hero-kicker {
-  color: #fff; font-size: 13px; font-weight: 600;
-  letter-spacing: .14em; text-transform: uppercase;
-  text-shadow: 0 1px 14px rgba(0,0,0,.6);
-  margin: 0 0 10px;
-}
 .hero-copy h1 { color: #fff; text-shadow: 0 2px 34px rgba(0,0,0,.6), 0 1px 6px rgba(0,0,0,.45); }
 .hero-sub {
   color: rgba(255,255,255,.9);
@@ -203,23 +200,30 @@ a:hover { text-decoration: underline; }
   backdrop-filter: saturate(180%) blur(20px);
   border-radius: var(--r-lg);
   padding: 18px 24px;
-  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 14px 18px;
   box-shadow: 0 22px 60px rgba(0,0,0,.35);
 }
 .hero-strip ul {
   list-style: none;
   display: flex; flex-wrap: wrap; gap: 8px 22px;
   font-size: 14px; letter-spacing: -0.224px; color: var(--ink);
-  flex: 1 1 auto; margin-right: 8px;
 }
-.hero-strip li { display: flex; align-items: center; gap: 7px; }
-.hero-strip li::before {
-  content: "✓"; color: var(--primary); font-weight: 700;
+/* stat widget: big 27 + label beside CTA; checks list centered BELOW the strip */
+.hero-years {
+  flex: none; display: flex; align-items: center; gap: 12px;
+  padding: 0 26px 0 8px;
+  border-right: 1px solid rgba(0,0,0,.08);
+  margin-right: 18px;
 }
-/* desktop stat lockup: big blue 27 + one-line label, never wraps */
-.hero-years { flex: none; display: flex; align-items: center; gap: 10px; padding-left: 22px; border-left: 1px solid rgba(0,0,0,.08); margin-right: 8px; }
-.hero-years .year-num { font-size: 40px; font-weight: 600; letter-spacing: -1.5px; color: var(--blue); line-height: 1; }
-.hero-years small { font-size: 13px; line-height: 1.2; color: #6e6e73; font-weight: 500; white-space: nowrap; }
+.hero-years .year-num { font-size: 58px; font-weight: 600; letter-spacing: -2.5px; color: var(--blue); line-height: .85; }
+.hero-years small { font-size: 15px; line-height: 1.16; color: #6e6e73; font-weight: 500; white-space: nowrap; }
+.hero-checks {
+  list-style: none; display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 8px 22px; margin: 12px auto 0; padding: 0 10px;
+  font-size: 14px; letter-spacing: -0.224px; color: var(--ink);
+}
+.hero-checks li { display: flex; align-items: center; gap: 7px; }
+.hero-checks li::before { content: "✓"; color: var(--primary); font-weight: 700; }
 .hero-strip .btn { flex: none; }
 
 /* ---------- full-bleed tiles; the color change is the divider ---------- */
@@ -462,9 +466,10 @@ video-facade:hover .video-play { transform: translate(-50%, -50%) scale(1.05); }
   .sub-nav .cta-mobile { display: block; margin: 16px auto 6px; padding: 12px 34px; color: #fff; }
   .hero-strip { flex-direction: column; align-items: stretch; text-align: center; }
   .hero-strip ul { justify-content: center; }
-  .hero-years { display: flex; align-items: center; justify-content: center; gap: 8px; padding-top: 4px; }
-  .hero-years .year-num { font-size: 34px; font-weight: 700; letter-spacing: -1px; color: var(--blue); line-height: 1; }
-  .hero-years small { font-size: 12px; line-height: 1.25; color: var(--ink); font-weight: 600; white-space: nowrap; }
+  .hero-years { display: flex; align-items: center; justify-content: center; gap: 10px; padding-right: 18px; border-right: 1px solid rgba(0,0,0,.08); }
+  .hero-years .year-num { font-size: 44px; font-weight: 700; letter-spacing: -2px; color: var(--blue); line-height: .85; }
+  .hero-years small { font-size: 13px; line-height: 1.2; color: #6e6e73; font-weight: 600; white-space: nowrap; }
+  .hero-checks { margin: 10px auto 0; }
   .hero-strip .btn { width: 100%; }
 }
 @media (min-width: 900px) {

@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=31">
+<link rel="stylesheet" href="styles.css?v=33">
 </head>
 <body>
 
@@ -30,7 +30,7 @@
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </nav>
-    <p class="nav-badge" aria-label="27 years of service — super reliable">Trusted for <strong>27 years</strong> <span class="star" aria-hidden="true">★</span> Super&nbsp;Reliable</p>
+    <p class="nav-badge nav-badge-top" aria-label="27 years of service — super reliable"><span class="year-big">27</span><span class="year-label">years of<br>service</span><span class="badge-dot" aria-hidden="true"></span><span class="badge-word">Super&nbsp;Reliable</span></p>
     <button class="nav-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle menu"><span></span><span></span><span></span></button>
     <div class="navlinks" id="navlinks">
       <span class="nav-badge-mobile"><span class="star" aria-hidden="true">★</span> Trusted for 27 years · Super&nbsp;Reliable</span>
@@ -54,19 +54,18 @@
     </div>
     <div class="hero-inner wrap wide">
       <div class="hero-copy">
-        <p class="hero-kicker">Serving New Jersey for 27 years</p>
         <h1>Your chauffeur awaits.</h1>
         <p class="hero-sub">Door-to-terminal car service from New Providence, NJ.</p>
       </div>
       <div class="hero-strip">
-        <ul>
-          <li>Flight tracking</li>
-          <li>Fixed all-inclusive quotes</li>
-          <li>Sedans · SUVs (seats 7)</li>
-        </ul>
-        <div class="hero-years" aria-hidden="true"><span class="year-num">27</span><small>years of<br>service</small></div>
+        <div class="hero-years" aria-label="27 years of service"><span class="year-num">27</span><small>years of<br>service</small></div>
         <a href="#quote" class="btn btn-lg btn-accent">Get an Instant Quote</a>
       </div>
+      <ul class="hero-checks">
+        <li>Flight tracking</li>
+        <li>Fixed all-inclusive quotes</li>
+        <li>Sedans · SUVs (seats 7)</li>
+      </ul>
     </div>
   </section>
 
